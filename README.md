@@ -4,7 +4,7 @@ Browly is a browser game about shaping eyebrows one hair at a time. Start in the
 
 **[Play Browly in your browser](https://eyebrowsalonsimulator.me/)**
 
-![Classic 2D mode with an illustrated client and salon tools](media/browly.jpg)
+![Rin in Browly's 3D salon with the brow challenges and tool tray visible](media/rin-3d-salon.jpg)
 
 ## 3D salon
 
@@ -13,6 +13,8 @@ Browly is a browser game about shaping eyebrows one hair at a time. Start in the
 - Switch among tweezers, razor, scissors, brush, pencil, wax, tint, and thread. Use **Undo** or **Redo** to adjust your last edit.
 
 ## Classic 2D modes
+
+![Classic 2D mode with an illustrated client and salon tools](media/browly.jpg)
 
 | Mode | How it works |
 | --- | --- |
