@@ -1,12 +1,18 @@
 # Browly · Eyebrow Salon Simulator
 
-Browly is an illustrated 2D brow grooming game. Choose a client and use eight salon tools to trim, shape, and style their brows. Play for free in a mobile or desktop browser without an account, download, camera, or photo upload.
+Browly is a browser game about shaping eyebrows one hair at a time. Start in the 3D salon with Rin or Ren, or switch to **Classic 2D** for the illustrated salon. Play for free in a mobile or desktop browser without an account, download, camera, or photo upload.
 
 **[Play Browly in your browser](https://eyebrowsalonsimulator.me/)**
 
-![Browly Eyebrow Salon Simulator with an illustrated client and salon tools](media/browly.jpg)
+![Classic 2D mode with an illustrated client and salon tools](media/browly.jpg)
 
-## Game modes
+## 3D salon
+
+- Choose **Rin** or **Ren**. Use **Rotate**, then drag to inspect the character from another angle. Tap **Front** to return to the front view, or use **+** and **−** to zoom.
+- Open **Challenges** to pick a task, such as plucking stray hairs, clearing joined brows, or trimming long tips.
+- Switch among tweezers, razor, scissors, brush, pencil, wax, tint, and thread. Use **Undo** or **Redo** to adjust your last edit.
+
+## Classic 2D modes
 
 | Mode | How it works |
 | --- | --- |
@@ -14,7 +20,7 @@ Browly is an illustrated 2D brow grooming game. Choose a client and use eight sa
 | **Free Play** | Experiment with the tools and try your own styles without a score. |
 | **Daily** | Try the day's shared client and starting brows. A new challenge starts at midnight UTC. |
 
-## How to play
+## Classic 2D controls
 
 1. Pick a mode and a client. In Salon mode, read the request before you start.
 2. Select a tool. For your first try, use **Tweezers** to remove stray hairs outside the guide. Use scissors to trim the tips of longer hairs.
@@ -27,4 +33,4 @@ If a tool misbehaves or you find an issue on mobile, [open a GitHub issue](https
 
 ## 中文简介
 
-Browly 是一款免费的网页修眉模拟游戏，提供 9 位插画顾客和 8 种工具。你可以按顾客要求修眉、自由造型，或参加每日挑战。完成后可对比修眉前后的效果并导出 PNG。[打开游戏](https://eyebrowsalonsimulator.me/)。
+Browly 是一款免费的网页修眉模拟游戏。首页的 3D 沙龙可以选择 Rin 或 Ren，旋转、缩放模型，并完成拔杂毛、修剪长眉毛等挑战。点击 **Classic 2D** 可以切回原版，体验 9 位插画顾客、自由造型和每日挑战。[打开游戏](https://eyebrowsalonsimulator.me/)。
